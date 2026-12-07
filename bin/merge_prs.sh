@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-OWNER="iclr-blogposts"   # replace with your repo owner
+OWNER="SWASTIC-7"   # replace with your repo owner
 REPO="2027"     # replace with your repo name
 BASE_BRANCH="main" # or "master"
 
