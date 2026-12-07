@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://swastic-7.github.io/2027/sitemap.xml
